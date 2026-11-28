@@ -9,7 +9,7 @@ Główny, w pełni odtwarzalny skrypt uruchamiający analizy dla całego zadania
   - PUNKT 2: Ocena zależności występowania braków od cech (Welch t, chi2, regresja logistyczna)
   - PUNKT 3: Model ANCOVA (MCAR / MAR / MNAR 1D i 2D tipping-point; wykresy fig6–fig9)
   - PUNKT 4: Porównanie i interpretacja wyników estymacji ANCOVA w kontekście braków
-  - PUNKT 5: [Miejsce przygotowane do uzupełnienia przez zespół]
+  - PUNKT 5: Miara diagnostyczna oceny imputacji w kontekście modelu ANCOVA
 
 Uruchomienie:
     .venv\\Scripts\\python.exe kod_zadanie1A.py
@@ -432,7 +432,7 @@ def uruchom_punkt4(df_raw: pd.DataFrame) -> None:
     print(f"Tabela punktu 4 zapisana w: {RES / 'tab_p4_podsumowanie.csv'}")
 
 # =============================================================================
-# PUNKT 5 – [MIEJSCE NA ROZWIĄZANIE PUNKTU 5 – DO UZUPEŁNIENIA PRZEZ ZESPÓŁ]
+# PUNKT 5 – Miara diagnostyczna oceny imputacji w kontekście modelu ANCOVA
 # =============================================================================
 
 def uruchom_punkt5(df_raw: pd.DataFrame) -> None:
