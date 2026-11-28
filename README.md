@@ -9,7 +9,7 @@ ZABMID/
 ├── data/
 │   └── ka01.csv                                       # zbiór danych grupy (N = 805)
 ├── notebooks/
-│   ├── 00_raport_koncowy_ZAB_zadanie1A.ipynb          # zintegrowany raport (Pkt 1–4 + szablon Pkt 5)
+│   ├── 00_raport_koncowy_ZAB_zadanie1A.ipynb          # zintegrowany raport (Pkt 1–5)
 │   ├── 01_analiza_struktury.ipynb                     # PUNKT 1 – analiza struktury i braków
 │   ├── 02_analiza_mechanizmu_brakow.ipynb             # PUNKT 2 – ocena mechanizmu braków
 │   └── 03_ancova_imputacja_mnar.ipynb                 # PUNKT 3 – ANCOVA (MCAR / MAR / MNAR 1D i 2D)
@@ -24,28 +24,25 @@ ZABMID/
 └── README.md
 ```
 
-
-## Instrukcja dla pozostałych osób z zespołu (dokończenie Punktu 5)
-
-Punkty **1, 2, 3 i 4** są ukończone. Do uzupełnienia pozostaje **Punkt 5**:
+## Uruchomienie i przygotowanie plików do oddania
 
 1. **Raport (HTML / PDF):**
-   - Otwórz `notebooks/00_raport_koncowy_ZAB_zadanie1A.ipynb`.
-   - Uzupełnij skład grupy na stronie tytułowej oraz wklej analizę, tabele, wykresy i wnioski w sekcji **Punkt 5**. Sekcja **Punkt 4** jest już uzupełniona.
-   - Wygeneruj zaktualizowany plik HTML jednym poleceniem (z katalogu `ZABMID/`):
+   - Główny notebook: `notebooks/00_raport_koncowy_ZAB_zadanie1A.ipynb`.
+   - Aby wykonać notebook i wygenerować raport HTML, uruchom z katalogu `ZABMID/`:
      ```powershell
      .\.venv\Scripts\python.exe -m jupyter nbconvert --to html --execute --output-dir . --output raport_ZAB_zadanie1A notebooks\00_raport_koncowy_ZAB_zadanie1A.ipynb
      ```
-     *(Opcjonalnie: otwórz `raport_ZAB_zadanie1A.html` w przeglądarce i zapisz jako PDF).*
+   - Raport HTML można otworzyć w przeglądarce i zapisać jako PDF.
 
 2. **Kod programu i wydruk wyników:**
-   - W pliku `kod_zadanie1A.py` funkcja `uruchom_punkt4(df_raw)` jest już zaimplementowana i korzysta z wyników Punktu 3 (bez powtarzania imputacji). Uzupełnij jedynie `uruchom_punkt5(df_raw)` w miejscu oznaczonym `# TODO (ZESPÓŁ – PUNKT 5)`.
-   - Uruchom skrypt (z katalogu `ZABMID/`), co automatycznie zaktualizuje `wydruk_wynikow_zadanie1A.txt`:
+   - Zależności: `requirements.txt`.
+   - Uruchom główny skrypt z katalogu `ZABMID/`:
      ```powershell
      .\.venv\Scripts\python.exe kod_zadanie1A.py
      ```
+   - Skrypt zapisuje wyniki w `results/`, wykresy w `figures/` oraz wydruk w `wydruk_wynikow_zadanie1A.txt`.
 
-3. **Paczka do oddania na MS Teams (3 obowiązkowe elementy):**
-   - `raport_ZAB_zadanie1A.html` *(lub wyeksportowany z niego `.pdf`)*
-   - `kod_zadanie1A.py` *(wraz z modułem `src/punkt3_ancova_mi.py` i ścieżką `CSV_FILE` na samej górze pliku)*
-   - `wydruk_wynikow_zadanie1A.txt`
+3. **Pliki do przesłania na MS Teams:**
+   - `raport_ZAB_zadanie1A.html` (lub wersja PDF),
+   - `kod_zadanie1A.py` wraz z modułem `src/punkt3_ancova_mi.py` i danymi `data/ka01.csv`,
+   - `wydruk_wynikow_zadanie1A.txt`.
