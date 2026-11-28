@@ -15,8 +15,8 @@ ZABMID/
 │   └── 03_ancova_imputacja_mnar.ipynb                 # PUNKT 3 – ANCOVA (MCAR / MAR / MNAR 1D i 2D)
 ├── src/
 │   └── punkt3_ancova_mi.py                            # moduł obliczeniowy i wykresy dla Punktu 3
-├── figures/                                           # wykresy fig1–fig9 (300 dpi)
-├── results/                                           # tabele CSV i raport/wydruk Punktu 3
+├── figures/                                           # wykresy fig1–fig10 (300 dpi)
+├── results/                                           # tabele CSV i raport/wydruk punktów 3-5
 ├── kod_zadanie1A.py                                   # główny skrypt odtwarzający całe zadanie (MS Teams)
 ├── wydruk_wynikow_zadanie1A.txt                       # pełny wydruk wyników z konsoli (MS Teams)
 ├── raport_ZAB_zadanie1A.html                          # wyrenderowany raport końcowy (MS Teams)
